@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project 5 — Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header>
+    <div class="badge"><span class="live-dot"></span> Live Weather Data</div>
+    <h1>Weather Dashboard</h1>
+    <p class="subtitle">Search any city for real-time weather conditions</p>
+  </header>
+
+  <!-- SEARCH BAR -->
+  <div class="search-section">
+    <div class="search-bar" id="searchBar">
+      <input
+        class="search-input"
+        id="cityInput"
+        placeholder="Search city (e.g. Mumbai, Tokyo, London…)"
+        autocomplete="off"
+      />
+      <button class="locate-btn" id="locateBtn" title="Use my location">📍</button>
+      <button class="search-btn" id="searchBtn">🔍 Search</button>
+    </div>
+
+    <!-- Quick city pills -->
+    <div class="quick-cities">
+      <span class="city-pill" data-city="Mumbai">Mumbai</span>
+      <span class="city-pill" data-city="London">London</span>
+      <span class="city-pill" data-city="New York">New York</span>
+      <span class="city-pill" data-city="Tokyo">Tokyo</span>
+      <span class="city-pill" data-city="Dubai">Dubai</span>
+      <span class="city-pill" data-city="Paris">Paris</span>
+    </div>
+  </div>
+
+  <!-- WEATHER DISPLAY AREA -->
+  <div class="weather-container" id="weatherContainer">
+    <!-- Default empty state -->
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">🌍</div>
+      <div class="empty-title">Search for any city</div>
+      <div class="empty-sub">Enter a city name above or click a quick shortcut to see current weather conditions, temperature, humidity, wind and more.</div>
+      <div class="api-note">⚡ Demo mode active — showing realistic mock data. Replace <code>API_KEY</code> in script.js with your free <a href="https://openweathermap.org/api" target="_blank">OpenWeatherMap</a> key for live data.</div>
+    </div>
+  </div>
+
+  <footer>Project 5 — Weather Dashboard | Thamarai Kannan P · CodSoft<br>
+    <span>Data: OpenWeatherMap API · Demo mode uses realistic mock data</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
